@@ -1,0 +1,8 @@
+Reference: https://github.com/stmenzi/kerr-spin-inference-pinn/blob/23e62cabe9205fd2c153b398a684c3b1dec2943f/kerr_core.csv
+R1 blob 42950ce3a6c48ec1f49fb0a32b2dc63ca1a73106
+R1 predictions rounded to 1e-10; max reference rounding error 5e-11
+Comparison of predicted spin, not proof of bitwise identity of all results.
+adam: n=125 mean_abs_diff=2.5138916282e-11 max_abs_diff=4.95648522225e-11 count_gt_1e-6=0
+adam_lbfgs: n=125 mean_abs_diff=2.67652393582e-11 max_abs_diff=8.40113256739e-11 count_gt_1e-6=0
+spectral: n=125 mean_abs_diff=7.97588679324e-10 max_abs_diff=1.07995904441e-08 count_gt_1e-6=0
+spectral_trust_region: n=125 mean_abs_diff=6.56025773482e-10 max_abs_diff=4.11456979599e-09 count_gt_1e-6=0

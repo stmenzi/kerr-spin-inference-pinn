@@ -1,0 +1,244 @@
+{
+  "pilot": false,
+  "partial": true,
+  "case_offset": 0,
+  "cases": [
+    [
+      0.3,
+      0.01,
+      2
+    ],
+    [
+      0.2,
+      0.03,
+      1
+    ],
+    [
+      0.9,
+      0.01,
+      1
+    ],
+    [
+      0.9,
+      0.05,
+      1
+    ],
+    [
+      0.3,
+      0.1,
+      4
+    ],
+    [
+      0.5,
+      0.1,
+      3
+    ],
+    [
+      0.3,
+      0.03,
+      0
+    ],
+    [
+      0.9,
+      0.0,
+      2
+    ],
+    [
+      0.2,
+      0.1,
+      1
+    ],
+    [
+      0.2,
+      0.03,
+      0
+    ],
+    [
+      0.5,
+      0.0,
+      2
+    ],
+    [
+      0.2,
+      0.05,
+      3
+    ],
+    [
+      0.5,
+      0.03,
+      3
+    ],
+    [
+      0.3,
+      0.05,
+      1
+    ],
+    [
+      0.3,
+      0.1,
+      2
+    ],
+    [
+      0.3,
+      0.03,
+      4
+    ],
+    [
+      0.9,
+      0.05,
+      3
+    ],
+    [
+      0.2,
+      0.05,
+      4
+    ],
+    [
+      0.7,
+      0.01,
+      4
+    ],
+    [
+      0.9,
+      0.05,
+      0
+    ],
+    [
+      0.7,
+      0.1,
+      3
+    ],
+    [
+      0.5,
+      0.1,
+      1
+    ],
+    [
+      0.5,
+      0.01,
+      2
+    ],
+    [
+      0.3,
+      0.03,
+      3
+    ],
+    [
+      0.5,
+      0.0,
+      4
+    ],
+    [
+      0.7,
+      0.03,
+      1
+    ],
+    [
+      0.2,
+      0.05,
+      2
+    ],
+    [
+      0.2,
+      0.0,
+      3
+    ],
+    [
+      0.3,
+      0.1,
+      3
+    ],
+    [
+      0.3,
+      0.0,
+      3
+    ],
+    [
+      0.5,
+      0.01,
+      0
+    ],
+    [
+      0.2,
+      0.1,
+      2
+    ]
+  ],
+  "source_file": "kerr_teukolsky_study.py",
+  "source_sha256": "4c07b011bf7529c240e873e6b71df9b9d310bacf3cdc34bc3dc5bbc097ec7a3d",
+  "source_commit_expected": "23e62cabe9205fd2c153b398a684c3b1dec2943f",
+  "source_git_blob": "9a18360b3ab489c97a133817c5994504f27f4983",
+  "expected_git_blob": "9a18360b3ab489c97a133817c5994504f27f4983",
+  "git_head": null,
+  "git_tracked_status": null,
+  "source_extracted": false,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "logical_cpus": 5,
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/torch/lib/libgomp.so.1",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "device": "CPU",
+  "dtype": "float64",
+  "epochs": 800,
+  "lbfgs": 50,
+  "omega": 0.5,
+  "cache_policy": "matrix cache prebuilt and timed separately for each spectral fit; eigenpair cache reset before every fit, retained within fit; synthetic data generation excluded; imports and warmup excluded",
+  "timing": "perf_counter wall time; sequential fits; deterministic randomized order per paired case",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "noise": [
+    0.0,
+    0.01,
+    0.03,
+    0.05,
+    0.1
+  ],
+  "spins": [
+    0.2,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "cpu_quota": "400000 100000",
+  "cpu_affinity": [
+    0
+  ]
+}
