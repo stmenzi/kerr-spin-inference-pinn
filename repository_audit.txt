@@ -1,0 +1,65 @@
+ASCOM-D-26-00358R1 — R1 repository inspection, 2026-12-13
+Repository: https://github.com/stmenzi/kerr-spin-inference-pinn
+Commit: 23e62cabe9205fd2c153b398a684c3b1dec2943f
+Main source Git blob: 9a18360b3ab489c97a133817c5994504f27f4983
+
+Read directly from repository at the pinned commit:
+File                              records  duplicate keys  nonfinite/missing a_hat
+kerr_core.csv                     1125     0               0
+kerr_architecture.csv              125     0               0
+kerr_fixed_profiles.csv            225     0               0
+kerr_starts.csv                    125     0               0
+kerr_soap_core.csv                 125     0               0
+kerr_sigmoid_k.csv                 100     0               0
+Total                             1825
+
+Recomputed original clean-data core MAE (25 cases per method):
+spectral             1.1342325412222465e-10
+spectral_trust_region 4.441114143105551e-13
+adam                 0.23732237624377026
+adam_lbfgs           0.0008638801947886621
+fixed_lambda         0.4914752120541393
+spectral_lambda      0.0001394443700855874
+soft_constraints     0.19365704913883786
+physics_only         0.24383987315726127
+data_only            0.221
+SOAP                 0.18307521200144694
+
+Matched subset (seed 0, all five spins, sigma 0 and 0.10; 10 cases/method):
+Method                  R1 stored MAE            Pilot measured MAE
+adam                    0.23698808278396072      0.23698808278396072
+adam_lbfgs              0.012966213181359978     0.01296621318063477
+spectral                0.012054145082426448     0.012054145106466541
+spectral_trust_region   0.012054144823175563     0.012054144536886583
+These are aggregate MAE agreements, not a row-by-row or complete independent reproduction.
+
+The repository also contains validation scripts, CSVs, plot sources, PDF figures and metadata.
+PyTorch 2.8.0 is recorded in requirements.txt; 2.8.0+cpu in SOAP metadata. Historical exact versions of the other dependencies were not archived.
+The original metadata's description of spectral orders is ambiguous: the inspected fit_spectral function uses order 22, as does synthetic data generation. Order 16 is used for convergence checks. README should explicitly clarify this.
+The connector granted read access only; no files or releases were published.
+A clean-environment execution of all original experiments was not performed.
+Pilot code: extracted copy of relevant functions from pinned source; not a byte-identical checkout. Local network access prevented cloning. Pilot used PyTorch 2.10.0+cpu, not historical PyTorch 2.8.0. All 40 timed fits returned finite results.
+
+
+R2 FULL GRID EXECUTION (500 fresh fits; 4 CPU-affined concurrent batches):
+Exact main source Git blob: 9a18360b3ab489c97a133817c5994504f27f4983
+500/500 successful, 125 per method, no duplicate keys, no nonfinite inferred spins.
+Original source verified by exact Git blob; no direct checkout available.
+Python 3.13.5; PyTorch 2.10.0+cpu; NumPy 2.3.5; SciPy 1.17.0.
+Full grid: five spins, five noise levels, five seeds; all original optimization settings.
+adam: n=125, median_s=2.8687358950001, MAE=0.2373142930396506, RMSE=0.2824925662920783
+adam_lbfgs: n=125, median_s=3.5432915129999856, MAE=0.005854785486556187, RMSE=0.009193013674916546
+spectral: n=125, median_s=0.006790146999719582, MAE=0.005756214767938044, RMSE=0.009279965779105075
+spectral_trust_region: n=125, median_s=0.010728481999649375, MAE=0.005756214537791479, RMSE=0.009279965261461546
+Reference: https://github.com/stmenzi/kerr-spin-inference-pinn/blob/23e62cabe9205fd2c153b398a684c3b1dec2943f/kerr_core.csv
+R1 blob 42950ce3a6c48ec1f49fb0a32b2dc63ca1a73106
+R1 predictions rounded to 1e-10; max reference rounding error 5e-11
+Comparison of predicted spin, not proof of bitwise identity of all results.
+adam: n=125 mean_abs_diff=2.5138916282e-11 max_abs_diff=4.95648522225e-11 count_gt_1e-6=0
+adam_lbfgs: n=125 mean_abs_diff=2.67652393582e-11 max_abs_diff=8.40113256739e-11 count_gt_1e-6=0
+spectral: n=125 mean_abs_diff=7.97588679324e-10 max_abs_diff=1.07995904441e-08 count_gt_1e-6=0
+spectral_trust_region: n=125 mean_abs_diff=6.56025773482e-10 max_abs_diff=4.11456979599e-09 count_gt_1e-6=0
+
+Historical full 1,825-run fresh reproduction not performed. No public R2 commit has been created.
+
+Re-executed original internal angular consistency check, 5 spins: maximum order-16 vs order-22 eigenvalue difference = 4.796163466380676e-14; maximum pointwise ODE residual = 3.4283687000424834e-12. See runtime_full/angular_consistency_recheck.csv.

@@ -1,0 +1,8 @@
+# R2 runtime environment, separate from historical R1 requirements.txt.
+# Python 3.13.5 was used. Recorded experiment-related dependency versions: runtime_full/pip_freeze.txt.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+torch==2.10.0+cpu
+threadpoolctl==3.6.0
